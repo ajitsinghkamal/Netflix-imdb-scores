@@ -1,0 +1,89 @@
+.codex-imdb-badge {
+  position: absolute !important;
+  top: 8px;
+  right: 8px;
+  z-index: 20;
+  background: rgba(15, 15, 15, .92) !important;
+  border: 1px solid rgba(255, 255, 255, .35);
+  border-radius: 6px;
+  color: #fff !important;
+  display: inline-block;
+  font: 700 12px/1.2 Arial, sans-serif !important;
+  padding: 6px 8px;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+
+.codex-imdb-badge[data-state='ready']:not([data-preview='true']) {
+  background: #f5c518 !important;
+  border-color: #f5c518;
+  color: #111 !important;
+}
+
+.codex-imdb-badge[data-state='missing'] {
+  background: rgba(35, 35, 35, .9) !important;
+}
+
+.codex-imdb-badge[data-preview='true'] {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  align-items: center;
+  background: rgba(42, 42, 42, .65) !important;
+  border: 2px solid rgba(255, 255, 255, .55);
+  border-radius: 50%;
+  color: #fff !important;
+  display: inline-flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  height: 3.2em;
+  justify-content: center;
+  margin-left: .5em;
+  padding: 0 !important;
+  width: 3.2em;
+}
+
+.codex-imdb-badge[data-preview='true'][data-state='ready'] {
+  border-radius: 999px;
+  gap: .3em;
+  min-width: 3.2em;
+  padding: 0 .7em !important;
+  width: auto;
+}
+
+.codex-imdb-badge[data-preview='true']:hover,
+.codex-imdb-badge[data-preview='true']:focus-visible {
+  border-color: #fff;
+  background: rgba(80, 80, 80, .85) !important;
+}
+
+.codex-imdb-star {
+  display: inline-block;
+  position: relative;
+}
+
+.codex-imdb-star--crossed::after {
+  background: currentColor;
+  content: "";
+  height: 2px;
+  left: -12%;
+  position: absolute;
+  top: 50%;
+  transform: rotate(-45deg);
+  width: 124%;
+}
+
+.codex-imdb-badge[data-preview='true'] {
+  font-size: 13px !important;
+}
+
+.codex-imdb-badge[data-preview='true'] .codex-imdb-star--crossed {
+  font-size: 1.55em;
+}
+
+.codex-imdb-fallback-row {
+  align-items: center;
+  display: flex;
+  margin: 0 0 10px;
+}

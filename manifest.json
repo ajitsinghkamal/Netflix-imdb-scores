@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Netflix IMDb Scores",
+  "version": "0.3.0",
+  "description": "Show available IMDb ratings from OMDb on Netflix catalog cards.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.omdbapi.com/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.netflix.com/*"],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
